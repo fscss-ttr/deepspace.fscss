@@ -19,10 +19,6 @@ Quoted URL (always valid):
 @import((*) from "https://cdn.jsdelivr.net/gh/fscss-ttr/deepspace.fscss@main/deepspace.fscss")
 ```
 
-```html
-<script src="https://cdn.jsdelivr.net/npm/fscss@1.2.1/runtime.min.js" defer></script>
-```
-
 ## Quick start (contained)
 
 ```css
